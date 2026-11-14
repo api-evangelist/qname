@@ -20,7 +20,7 @@ accessModel:
   - authentication
   - rate-limits
   - security
-  generated: '2026-11-06'
+  generated: '2026-11-13'
   method: derived
 created: '2026-09-13'
 modified: '2026-10-06'
@@ -147,6 +147,10 @@ common:
   url: lifecycle/qname-lifecycle.yml
 - type: Conformance
   url: conformance/qname-conformance.yml
+- type: UsageTerms
+  url: terms/qname-terms-of-service.yml
+- type: DataProcessing
+  url: privacy/qname-privacy-policy.yml
 x-enrichment:
   date: '2026-09-14'
   status: enriched
