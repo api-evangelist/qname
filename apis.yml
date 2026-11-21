@@ -1,3 +1,4 @@
+aid: qname
 name: QName AI WHOIS API
 description: >-
   QName AI (qname.ai) is a domain-research workspace whose WHOIS/RDAP capability is exposed programmatically through a
@@ -20,7 +21,7 @@ accessModel:
   - authentication
   - rate-limits
   - security
-  generated: '2026-11-13'
+  generated: '2026-11-20'
   method: derived
 created: '2026-09-13'
 modified: '2026-10-06'
@@ -49,7 +50,8 @@ tags_raw:
   - developer-tools
   - domain-intelligence
 apis:
-  - name: QName AI WHOIS REST API
+  - aid: qname:qname-ai-whois-rest-api
+    name: QName AI WHOIS REST API
     description: >-
       Approval-gated REST API for WHOIS/RDAP lookups: GET /api/whois/{domain} (single), POST /api/whois/batch (batch),
       and GET /api/domain-traffic (traffic). Requires an admin-approved API key (qname_ prefix) and enforces per-request
